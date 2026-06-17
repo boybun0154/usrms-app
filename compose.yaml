@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: 'postgres:18.4-alpine'
+    restart: always
+    environment:
+      - 'POSTGRES_DB=usrms'
+      - 'POSTGRES_PASSWORD=mysecretpassword'
+      - 'POSTGRES_USER=sa'
+    ports:
+      - '5432:5432'

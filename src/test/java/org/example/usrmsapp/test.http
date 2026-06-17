@@ -1,0 +1,23 @@
+### Get all students sorted by last name in ascending order
+GET http://localhost:8080/api/v1/students
+Accept: application/json
+
+###
+
+### Get all Honor Roll students (students enrolled in a course with credit score >= 5)
+GET http://localhost:8080/api/v1/students/honor-roll
+Accept: application/json
+
+###
+
+### Register a new student and enroll them in a course by courseId (e.g. courseId=3)
+POST http://localhost:8080/api/v1/students?courseId=3
+Content-Type: application/json
+Accept: application/json
+
+{
+  "matricNumber": "E776",
+  "firstName": "Jane",
+  "lastName": "Dougherty",
+  "dateOfAdmission": "2026-06-15"
+}
